@@ -1,0 +1,67 @@
+# Environment variables (contains sensitive cookies and tokens)
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scraped data (don't commit actual scraped data)
+linkedin_*_data.json
+*_summary.txt
+*_complete_summary.txt
+
+# Debug files
+debug_*.png
+debug_*.html
+
+# Logs
+*.log
+
+# Playwright browsers
+.playwright/
+
+# PostgreSQL data
+postgres_data/

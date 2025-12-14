@@ -1,0 +1,200 @@
+WARNING:  StatReload detected changes in 'app/scraper/linkedin_scraper.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [164]
+/usr/local/lib/python3.10/site-packages/pydantic/_internal/_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'orm_mode' has been renamed to 'from_attributes'
+  warnings.warn(message, UserWarning)
+INFO:     Started server process [166]
+INFO:     Waiting for application startup.
+2025-12-14 10:50:56,091 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+2025-12-14 10:50:56,091 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-12-14 10:50:56,094 INFO sqlalchemy.engine.Engine select current_schema()
+2025-12-14 10:50:56,094 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-12-14 10:50:56,097 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+2025-12-14 10:50:56,097 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-12-14 10:50:56,099 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:50:56,103 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:50:56,103 INFO sqlalchemy.engine.Engine [generated in 0.00040s] ('pages', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:50:56,107 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:50:56,107 INFO sqlalchemy.engine.Engine [cached since 0.004494s ago] ('posts', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:50:56,108 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:50:56,108 INFO sqlalchemy.engine.Engine [cached since 0.005556s ago] ('comments', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:50:56,109 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:50:56,109 INFO sqlalchemy.engine.Engine [cached since 0.006498s ago] ('people', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:50:56,110 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'app/scraper/linkedin_scraper.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [166]
+/usr/local/lib/python3.10/site-packages/pydantic/_internal/_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'orm_mode' has been renamed to 'from_attributes'
+  warnings.warn(message, UserWarning)
+INFO:     Started server process [168]
+INFO:     Waiting for application startup.
+2025-12-14 10:51:17,626 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+2025-12-14 10:51:17,626 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-12-14 10:51:17,629 INFO sqlalchemy.engine.Engine select current_schema()
+2025-12-14 10:51:17,629 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-12-14 10:51:17,631 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+2025-12-14 10:51:17,631 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-12-14 10:51:17,632 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:51:17,636 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:51:17,636 INFO sqlalchemy.engine.Engine [generated in 0.00029s] ('pages', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:51:17,640 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:51:17,640 INFO sqlalchemy.engine.Engine [cached since 0.003958s ago] ('posts', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:51:17,641 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:51:17,641 INFO sqlalchemy.engine.Engine [cached since 0.005063s ago] ('comments', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:51:17,642 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:51:17,642 INFO sqlalchemy.engine.Engine [cached since 0.005957s ago] ('people', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:51:17,643 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [168]
+INFO:     Stopping reloader process [1]
+INFO:     Will watch for changes in these directories: ['/app']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [1] using StatReload
+/usr/local/lib/python3.10/site-packages/pydantic/_internal/_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'orm_mode' has been renamed to 'from_attributes'
+  warnings.warn(message, UserWarning)
+INFO:     Started server process [8]
+INFO:     Waiting for application startup.
+2025-12-14 10:51:32,180 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+2025-12-14 10:51:32,180 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-12-14 10:51:32,183 INFO sqlalchemy.engine.Engine select current_schema()
+2025-12-14 10:51:32,184 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-12-14 10:51:32,185 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+2025-12-14 10:51:32,185 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-12-14 10:51:32,187 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:51:32,191 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:51:32,191 INFO sqlalchemy.engine.Engine [generated in 0.00033s] ('pages', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:51:32,195 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:51:32,195 INFO sqlalchemy.engine.Engine [cached since 0.004443s ago] ('posts', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:51:32,197 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:51:32,197 INFO sqlalchemy.engine.Engine [cached since 0.006295s ago] ('comments', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:51:32,198 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = $1::VARCHAR AND pg_catalog.pg_class.relkind = ANY (ARRAY[$2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != $7::VARCHAR
+2025-12-14 10:51:32,198 INFO sqlalchemy.engine.Engine [cached since 0.00748s ago] ('people', 'r', 'p', 'f', 'v', 'm', 'pg_catalog')
+2025-12-14 10:51:32,199 INFO sqlalchemy.engine.Engine COMMIT
+2025-12-14 10:51:40,006 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:51:40,009 INFO sqlalchemy.engine.Engine SELECT pages.id, pages.linkedin_id, pages.name, pages.url, pages.profile_picture_url, pages.description, pages.industry, pages.follower_count, pages.head_count, pages.website, pages.specialities 
+FROM pages 
+WHERE pages.linkedin_id = $1::VARCHAR
+INFO:     Application startup complete.
+2025-12-14 10:51:40,009 INFO sqlalchemy.engine.Engine [generated in 0.00042s] ('google',)
+2025-12-14 10:51:40,016 INFO sqlalchemy.engine.Engine SELECT posts.page_id AS posts_page_id, posts.id AS posts_id, posts.content AS posts_content, posts.likes_count AS posts_likes_count, posts.comments_count AS posts_comments_count, posts.post_url AS posts_post_url, posts.published_date AS posts_published_date 
+FROM posts 
+WHERE posts.page_id IN ($1::INTEGER)
+2025-12-14 10:51:40,016 INFO sqlalchemy.engine.Engine [generated in 0.00039s] (19,)
+2025-12-14 10:51:40,020 INFO sqlalchemy.engine.Engine SELECT people.page_id AS people_page_id, people.id AS people_id, people.name AS people_name, people.profile_url AS people_profile_url, people.designation AS people_designation 
+FROM people 
+WHERE people.page_id IN ($1::INTEGER)
+2025-12-14 10:51:40,021 INFO sqlalchemy.engine.Engine [generated in 0.00030s] (19,)
+Falling back to Guest Mode due to: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.linkedin.com/company/google
+Call log:
+  - navigating to "https://www.linkedin.com/company/google", waiting until "domcontentloaded"
+
+HF API returned 410, falling back to local summary.
+2025-12-14 10:52:27,388 INFO sqlalchemy.engine.Engine DELETE FROM pages WHERE pages.id = $1::INTEGER
+2025-12-14 10:52:27,388 INFO sqlalchemy.engine.Engine [generated in 0.00040s] (19,)
+2025-12-14 10:52:27,392 INFO sqlalchemy.engine.Engine COMMIT
+2025-12-14 10:52:27,409 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:52:27,411 INFO sqlalchemy.engine.Engine INSERT INTO pages (linkedin_id, name, url, profile_picture_url, description, industry, follower_count, head_count, website, specialities) VALUES ($1::VARCHAR, $2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::JSON) RETURNING pages.id
+2025-12-14 10:52:27,411 INFO sqlalchemy.engine.Engine [generated in 0.00042s] ('google', 'Google', 'https://www.linkedin.com/company/google', '/static/images/75367db596b042ccae826e64bb61fbda.jpg', "A problem isn't truly solved until it's solved for all. Googlers build products that help create opportunities for everyone, whether down the street  ... (467 characters truncated) ... r all. Googlers build products that help create opp... Their digital presence reflects a commitment to professional engagement and market leadership.", 'Software', 39918701, 0, 'https://www.linkedin.com/company/google', '[]')
+2025-12-14 10:52:27,414 INFO sqlalchemy.engine.Engine COMMIT
+2025-12-14 10:52:27,417 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:52:27,418 INFO sqlalchemy.engine.Engine SELECT pages.id, pages.linkedin_id, pages.name, pages.url, pages.profile_picture_url, pages.description, pages.industry, pages.follower_count, pages.head_count, pages.website, pages.specialities 
+FROM pages 
+WHERE pages.id = $1::INTEGER
+2025-12-14 10:52:27,419 INFO sqlalchemy.engine.Engine [generated in 0.00024s] (20,)
+2025-12-14 10:52:27,421 INFO sqlalchemy.engine.Engine COMMIT
+2025-12-14 10:52:27,423 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:52:27,423 INFO sqlalchemy.engine.Engine SELECT pages.id, pages.linkedin_id, pages.name, pages.url, pages.profile_picture_url, pages.description, pages.industry, pages.follower_count, pages.head_count, pages.website, pages.specialities 
+FROM pages 
+WHERE pages.linkedin_id = $1::VARCHAR
+2025-12-14 10:52:27,424 INFO sqlalchemy.engine.Engine [cached since 47.53s ago] ('google',)
+2025-12-14 10:52:27,426 INFO sqlalchemy.engine.Engine SELECT posts.page_id AS posts_page_id, posts.id AS posts_id, posts.content AS posts_content, posts.likes_count AS posts_likes_count, posts.comments_count AS posts_comments_count, posts.post_url AS posts_post_url, posts.published_date AS posts_published_date 
+FROM posts 
+WHERE posts.page_id IN ($1::INTEGER)
+2025-12-14 10:52:27,426 INFO sqlalchemy.engine.Engine [cached since 47.53s ago] (20,)
+2025-12-14 10:52:27,428 INFO sqlalchemy.engine.Engine SELECT people.page_id AS people_page_id, people.id AS people_id, people.name AS people_name, people.profile_url AS people_profile_url, people.designation AS people_designation 
+FROM people 
+WHERE people.page_id IN ($1::INTEGER)
+2025-12-14 10:52:27,428 INFO sqlalchemy.engine.Engine [cached since 47.53s ago] (20,)
+INFO:     172.18.0.1:35526 - "POST /api/v1/update HTTP/1.1" 200 OK
+2025-12-14 10:52:27,431 INFO sqlalchemy.engine.Engine ROLLBACK
+2025-12-14 10:53:22,227 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:53:22,227 INFO sqlalchemy.engine.Engine SELECT pages.id, pages.linkedin_id, pages.name, pages.url, pages.profile_picture_url, pages.description, pages.industry, pages.follower_count, pages.head_count, pages.website, pages.specialities 
+FROM pages 
+WHERE pages.linkedin_id = $1::VARCHAR
+2025-12-14 10:53:22,227 INFO sqlalchemy.engine.Engine [cached since 102.5s ago] ('google',)
+2025-12-14 10:53:22,229 INFO sqlalchemy.engine.Engine SELECT posts.page_id AS posts_page_id, posts.id AS posts_id, posts.content AS posts_content, posts.likes_count AS posts_likes_count, posts.comments_count AS posts_comments_count, posts.post_url AS posts_post_url, posts.published_date AS posts_published_date 
+FROM posts 
+WHERE posts.page_id IN ($1::INTEGER)
+2025-12-14 10:53:22,230 INFO sqlalchemy.engine.Engine [cached since 102.5s ago] (20,)
+2025-12-14 10:53:22,231 INFO sqlalchemy.engine.Engine SELECT people.page_id AS people_page_id, people.id AS people_id, people.name AS people_name, people.profile_url AS people_profile_url, people.designation AS people_designation 
+FROM people 
+WHERE people.page_id IN ($1::INTEGER)
+2025-12-14 10:53:22,231 INFO sqlalchemy.engine.Engine [cached since 102.5s ago] (20,)
+Falling back to Guest Mode due to: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.linkedin.com/company/google
+Call log:
+  - navigating to "https://www.linkedin.com/company/google", waiting until "domcontentloaded"
+
+HF API returned 410, falling back to local summary.
+2025-12-14 10:54:09,718 INFO sqlalchemy.engine.Engine DELETE FROM pages WHERE pages.id = $1::INTEGER
+2025-12-14 10:54:09,719 INFO sqlalchemy.engine.Engine [cached since 102.8s ago] (20,)
+2025-12-14 10:54:09,736 INFO sqlalchemy.engine.Engine COMMIT
+2025-12-14 10:54:09,740 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:54:09,741 INFO sqlalchemy.engine.Engine INSERT INTO pages (linkedin_id, name, url, profile_picture_url, description, industry, follower_count, head_count, website, specialities) VALUES ($1::VARCHAR, $2::VARCHAR, $3::VARCHAR, $4::VARCHAR, $5::VARCHAR, $6::VARCHAR, $7::INTEGER, $8::INTEGER, $9::VARCHAR, $10::JSON) RETURNING pages.id
+2025-12-14 10:54:09,741 INFO sqlalchemy.engine.Engine [cached since 102.8s ago] ('google', 'Google', 'https://www.linkedin.com/company/google', '/static/images/7b49221f76c5454987bebf37d9b19d13.jpg', "A problem isn't truly solved until it's solved for all. Googlers build products that help create opportunities for everyone, whether down the street  ... (467 characters truncated) ... r all. Googlers build products that help create opp... Their digital presence reflects a commitment to professional engagement and market leadership.", 'Software', 39918709, 0, 'https://www.linkedin.com/company/google', '[]')
+2025-12-14 10:54:09,743 INFO sqlalchemy.engine.Engine COMMIT
+2025-12-14 10:54:09,748 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:54:09,749 INFO sqlalchemy.engine.Engine SELECT pages.id, pages.linkedin_id, pages.name, pages.url, pages.profile_picture_url, pages.description, pages.industry, pages.follower_count, pages.head_count, pages.website, pages.specialities 
+FROM pages 
+WHERE pages.id = $1::INTEGER
+2025-12-14 10:54:09,749 INFO sqlalchemy.engine.Engine [cached since 102.8s ago] (21,)
+2025-12-14 10:54:09,751 INFO sqlalchemy.engine.Engine COMMIT
+2025-12-14 10:54:09,752 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-12-14 10:54:09,752 INFO sqlalchemy.engine.Engine SELECT pages.id, pages.linkedin_id, pages.name, pages.url, pages.profile_picture_url, pages.description, pages.industry, pages.follower_count, pages.head_count, pages.website, pages.specialities 
+FROM pages 
+WHERE pages.linkedin_id = $1::VARCHAR
+2025-12-14 10:54:09,752 INFO sqlalchemy.engine.Engine [cached since 150.3s ago] ('google',)
+2025-12-14 10:54:09,757 INFO sqlalchemy.engine.Engine SELECT posts.page_id AS posts_page_id, posts.id AS posts_id, posts.content AS posts_content, posts.likes_count AS posts_likes_count, posts.comments_count AS posts_comments_count, posts.post_url AS posts_post_url, posts.published_date AS posts_published_date 
+FROM posts 
+WHERE posts.page_id IN ($1::INTEGER)
+2025-12-14 10:54:09,757 INFO sqlalchemy.engine.Engine [cached since 150.3s ago] (21,)
+2025-12-14 10:54:09,758 INFO sqlalchemy.engine.Engine SELECT people.page_id AS people_page_id, people.id AS people_id, people.name AS people_name, people.profile_url AS people_profile_url, people.designation AS people_designation 
+FROM people 
+WHERE people.page_id IN ($1::INTEGER)
+2025-12-14 10:54:09,759 INFO sqlalchemy.engine.Engine [cached since 150.3s ago] (21,)
+INFO:     172.18.0.1:53098 - "POST /api/v1/update HTTP/1.1" 200 OK
+2025-12-14 10:54:09,764 INFO sqlalchemy.engine.Engine ROLLBACK
